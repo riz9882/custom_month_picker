@@ -6,6 +6,12 @@ A lightweight, customizable **month picker popup** for Flutter. Display the
 months of the year in a responsive grid inside a rounded card, let the user
 pick one, and (optionally) disable months past a given index.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/riz9882/custom_month_picker/main/screenshots/preview.png" alt="Default 3-column picker with short month labels" width="280" />
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/riz9882/custom_month_picker/main/screenshots/customized.png" alt="Customized 4-column picker with full month names" width="280" />
+</p>
+
 - ✅ Drop-in widget or one-line dialog helper
 - ✅ Fully theme-able (colors, radii, font sizes, padding, grid spacing)
 - ✅ Auto-detected phone vs tablet layout (overridable)

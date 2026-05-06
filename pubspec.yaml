@@ -20,3 +20,9 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+screenshots:
+  - description: "Default 3-column picker with short month labels and August selected."
+    path: screenshots/preview.png
+  - description: "Customized 4-column picker with full month names and May selected."
+    path: screenshots/customized.png
