@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1
+
+- Added preview screenshots (default 3-column picker with short labels and a
+  customized 4-column picker with full month names) to the README and to the
+  pub.dev screenshot carousel.
+
 ## 0.1.0
 
 Initial release.
