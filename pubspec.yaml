@@ -1,0 +1,22 @@
+name: custom_month_picker
+description: A lightweight, customizable month picker popup for Flutter. Pick a month from a responsive grid with full theming, optional disabled months, and a one-line dialog helper.
+version: 0.1.0
+homepage: https://github.com/riz9882/custom_month_picker
+repository: https://github.com/riz9882/custom_month_picker
+issue_tracker: https://github.com/riz9882/custom_month_picker/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
